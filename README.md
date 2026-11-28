@@ -8,10 +8,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/Moustafa-devloper/AnimeRiftg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-animeriftg-dark.svg"><img src="assets/project-animeriftg-light.svg" width="49%" alt="AnimeRiftg"></picture></a>&nbsp;<a href="https://github.com/Moustafa-devloper/Repo-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-repo-dark.svg"><img src="assets/project-repo-light.svg" width="49%" alt="Repo-"></picture></a>
-
-<a href="https://github.com/Moustafa-devloper/Def"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-def-dark.svg"><img src="assets/project-def-light.svg" width="49%" alt="Def"></picture></a>&nbsp;<a href="https://github.com/Moustafa-devloper/Weeb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-weeb-dark.svg"><img src="assets/project-weeb-light.svg" width="49%" alt="Weeb"></picture></a>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
