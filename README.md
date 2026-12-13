@@ -58,6 +58,16 @@ css         ██                     5%
 | [AnimeRiftg](https://github.com/Moustafa-devloper/AnimeRiftg) | ⭐ My most-starred repo |
 | [Moustafa-devloper](https://github.com/Moustafa-devloper/Moustafa-devloper) | My GitHub profile |
 | [Repo-](https://github.com/Moustafa-devloper/Repo-) · [Def](https://github.com/Moustafa-devloper/Def) · [Weeb](https://github.com/Moustafa-devloper/Weeb) | More of my repos |
+| [stardew-valley-arabic](https://github.com/Moustafa-devloper/stardew-valley-arabic) | Arabic translation mod for Stardew Valley (SMAPI) |
+| [arab-downloader](https://github.com/Moustafa-devloper/arab-downloader) | Arabic-first downloader — Rust + Python, Arabic/English GUI |
+
+## 🏆 Achievements / Highlights
+
+- 🌾 **Stardew Valley Arabic mod** — [stardew-valley-arabic](https://github.com/Moustafa-devloper/stardew-valley-arabic): Arabic translation mod for Stardew Valley, built with SMAPI.
+- ⛺ **Beach Tent** — Stardew Valley expansion mod with a tent, NPC Yusuf, and a custom interior.
+- ⬇️ **arab-downloader** — [arab-downloader](https://github.com/Moustafa-devloper/arab-downloader): Arabic-first downloader in Rust + Python with an Arabic/English GUI.
+- 🎌 **Anime CLIs** — AnimeWitcher, Anime3rb, and AnimeSlayer: Python command-line tools for anime.
+- 🏅 **GitHub Achievements** — YOLO and Quickdraw.
 
 ## 📫 How to Reach Me
 
